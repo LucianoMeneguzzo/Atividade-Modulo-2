@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevCraft — Aprenda a programar do zero</title>
+  <meta name="description" content="Curso online e 100% prático de programação para quem nunca escreveu uma linha de código. Inscreva-se e comece a construir projetos reais." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0E1A'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' fill='%23F5A623' text-anchor='middle'%3E%3C/%3E%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#topo" class="logo">&lt;DevCraft/&gt;</a>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos" class="nav__extra">Depoimentos</a>
+        <a href="#inscricao" class="nav__cta">Inscreva-se</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="topo" class="hero">
+    <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+    <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <div class="editor-dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <span class="badge">🟢 Turma de Agosto/2026 — vagas abertas</span>
+
+      <p class="eyebrow">// aprenda_programacao.js</p>
+
+      <h1 class="hero__title">
+        Aprenda a programar do zero e construa
+        <span class="gradient-text">projetos reais</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        Um curso 100% prático, em português, pensado para quem nunca escreveu uma linha de código.
+      </p>
+
+      <button id="ctaButton" class="btn btn--accent">Inscreva-se agora</button>
+    </div>
+  </section>
+
+  <!-- ===================== ESTATÍSTICAS ===================== -->
+  <!-- números de exemplo: troque pelos números reais do seu projeto -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat reveal">
+        <span class="stat__numero">500+</span>
+        <span class="stat__label">alunos formados</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__numero">4.9/5</span>
+        <span class="stat__label">avaliação média</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__numero">12</span>
+        <span class="stat__label">projetos práticos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <h2 class="reveal">O que você vai aprender</h2>
+      <ol class="trilha">
+        <li class="trilha__item reveal">
+          <span class="trilha__numero">01</span>
+          <div>
+            <h3>Estrutura (HTML)</h3>
+            <p>Como organizar o conteúdo de uma página com tags semânticas.</p>
+          </div>
+        </li>
+        <li class="trilha__item reveal">
+          <span class="trilha__numero">02</span>
+          <div>
+            <h3>Estilo (CSS)</h3>
+            <p>Como dar cor, espaçamento e identidade visual ao seu site.</p>
+          </div>
+        </li>
+        <li class="trilha__item reveal">
+          <span class="trilha__numero">03</span>
+          <div>
+            <h3>Interatividade (JS)</h3>
+            <p>Como fazer sua página reagir a cliques e conversar com APIs.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== INSTRUTOR ===================== -->
+  <!-- troque o nome, a bio e as iniciais do avatar pelos seus dados -->
+  <section id="instrutor" class="instrutor">
+    <div class="container instrutor__grid reveal">
+      <span class="avatar avatar--lg" aria-hidden="true">BC</span>
+      <div>
+        <p class="eyebrow-light">// quem_ensina.js</p>
+        <h2>Conheça quem te acompanha no curso</h2>
+        <p class="instrutor__nome">Bruno Carvalho</p>
+        <p class="instrutor__cargo">Desenvolvedor Full Stack há 8 anos · já formou mais de 500 alunos</p>
+        <p>Depois de anos trabalhando em startups e empresas de tecnologia, decidiu ensinar do jeito que gostaria de ter aprendido: direto ao ponto, com projetos reais desde a primeira aula.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <!-- depoimentos fictícios de exemplo -->
+  <section id="depoimentos" class="depoimentos">
+    <div class="container">
+      <h2 class="reveal">O que dizem os alunos</h2>
+      <div class="depoimentos__grid">
+        <article class="depoimento reveal">
+          <div class="depoimento__estrelas" aria-hidden="true">★★★★★</div>
+          <span class="sr-only">Avaliação: 5 de 5 estrelas</span>
+          <p class="depoimento__texto">"Consegui meu primeiro emprego como dev 3 meses depois de terminar o curso. A trilha prática fez toda a diferença."</p>
+          <div class="depoimento__autor">
+            <span class="avatar avatar--sm">CR</span>
+            <div>
+              <strong>Camila Rodrigues</strong>
+              <span>Turma de Fevereiro/2026</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="depoimento reveal">
+          <div class="depoimento__estrelas" aria-hidden="true">★★★★★</div>
+          <span class="sr-only">Avaliação: 5 de 5 estrelas</span>
+          <p class="depoimento__texto">"Didática incrível. Nunca me senti perdido, mesmo sendo iniciante total em programação."</p>
+          <div class="depoimento__autor">
+            <span class="avatar avatar--sm">TA</span>
+            <div>
+              <strong>Thiago Almeida</strong>
+              <span>Turma de Abril/2026</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="depoimento reveal">
+          <div class="depoimento__estrelas" aria-hidden="true">★★★★★</div>
+          <span class="sr-only">Avaliação: 5 de 5 estrelas</span>
+          <p class="depoimento__texto">"O suporte da comunidade fez toda a diferença pra eu não desistir nas primeiras semanas."</p>
+          <div class="depoimento__autor">
+            <span class="avatar avatar--sm">JM</span>
+            <div>
+              <strong>Juliana Martins</strong>
+              <span>Turma de Junho/2026</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HORÁRIOS ===================== -->
+  <section id="horarios" class="horarios">
+    <div class="container">
+      <h2 class="reveal">Horários e cronograma</h2>
+      <div class="horarios__grid">
+        <div class="horario-item reveal">
+          <span class="horario-item__rotulo">Aulas ao vivo</span>
+          <span class="horario-item__valor">Terças e quintas, 19h às 21h</span>
+        </div>
+        <div class="horario-item reveal">
+          <span class="horario-item__rotulo">Suporte da comunidade</span>
+          <span class="horario-item__valor">Segunda a sexta, 9h às 18h</span>
+        </div>
+        <div class="horario-item reveal">
+          <span class="horario-item__rotulo">Mentoria individual</span>
+          <span class="horario-item__valor">Sábados, sob agendamento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <h2 class="reveal">Perguntas frequentes</h2>
+      <div class="faq__lista">
+        <details class="faq__item reveal">
+          <summary>Preciso saber programar antes de começar?</summary>
+          <p>Não! O curso começa do absoluto zero, sem pré-requisitos.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Quanto tempo dura o curso?</summary>
+          <p>8 semanas, com aulas gravadas e encontros ao vivo toda semana.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Recebo certificado ao final?</summary>
+          <p>Sim, um certificado de conclusão é enviado por e-mail automaticamente.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Tem suporte se eu ficar com dúvida?</summary>
+          <p>Sim! Comunidade ativa para tirar dúvidas, além de mentoria semanal.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary>Quais as formas de pagamento?</summary>
+          <p>Pix, cartão de crédito (em até 12x) ou boleto bancário.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INSCRIÇÃO / CONTATO (formulário) ===================== -->
+  <section id="inscricao" class="inscricao">
+    <div class="container">
+      <div class="card reveal">
+        <h2>Garanta sua vaga</h2>
+        <p class="card__subtitle">Preencha os campos abaixo. Leva menos de um minuto.</p>
+
+        <form id="formInscricao">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required />
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="campo">
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" name="cep" placeholder="00000-000" inputmode="numeric" maxlength="9" />
+            <small id="cepStatus" class="cep-status" aria-live="polite"></small>
+          </div>
+
+          <div class="campo-dupla">
+            <div class="campo">
+              <label for="cidade">Cidade</label>
+              <input type="text" id="cidade" name="cidade" placeholder="Preenchido pelo CEP" />
+            </div>
+            <div class="campo">
+              <label for="estado">Estado</label>
+              <input type="text" id="estado" name="estado" placeholder="Preenchido pelo CEP" />
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem (opcional)</label>
+            <textarea id="mensagem" name="mensagem" rows="3"></textarea>
+          </div>
+
+          <p id="erroFormulario" class="erro-formulario hidden" role="alert"></p>
+
+          <button type="submit" class="btn btn--primary">Confirmar inscrição</button>
+        </form>
+
+        <div id="agradecimento" class="agradecimento hidden" aria-live="polite">
+          <h3>Obrigado, <span id="nomeAgradecimento"></span>! 🎉</h3>
+          <p>Sua inscrição foi confirmada. Enviamos os detalhes para o seu e-mail.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <!-- troque os links "#" pelas suas redes sociais reais, e o nome no crédito -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__marca">
+        <a href="#topo" class="logo">&lt;DevCraft/&gt;</a>
+        <p>Projeto criado para praticar Git, HTML, CSS e JavaScript — parte do curso Dev Full Stack + IA.</p>
+      </div>
+
+      <nav class="footer__links">
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#inscricao">Inscreva-se</a>
+      </nav>
+
+      <div class="footer__social">
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">YouTube</a>
+        <a href="#" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; 2026 DevCraft. Desenvolvido por <strong>[Seu Nome Aqui]</strong>.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
